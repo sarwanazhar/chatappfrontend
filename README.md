@@ -473,6 +473,3 @@ For issues and questions:
 ---
 
 **Built with ❤️ by Sarwan Azhar using React Native and Expo**
-```
-
-This comprehensive README provides complete documentation for your chat application, covering all aspects from setup and installation to architecture, API integration, and deployment. It's organized logically and includes detailed information about every package, component, route, and feature in your project.
